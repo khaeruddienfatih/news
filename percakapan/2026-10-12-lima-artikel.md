@@ -10,3 +10,4 @@ Pengguna meminta lima artikel terbaru, masing-masing 1.000–1.500 karakter, ber
 
 # Arahan redaksi — 8 Desember 2026
 Pengguna memberi tautan YouTube RDPU Komisi VIII DPR RI (7 Desember 2026) dan meminta diringkas menjadi beberapa artikel untuk news.elharamainwisata.com. Dibuat lima naskah draf (`artikel/2026-12-08-*.md`). Koreksi pengguna: hanya merangkum, jangan langsung mengunggah. Tiga draf (ID 21415–21417) sempat terunggah ke situs sebagai draf (tidak terbit); dua lainnya dibatalkan pengguna.
+- Lanjutan 8 Desember: enam naskah tambahan (`artikel/2026-12-08-*.md`, total sebelas) dan berkas tanya jawab + tips `artikel/2026-12-08-rdpu-tanya-jawab-tips.json` atas permintaan pengguna. Tidak ada yang diunggah ke situs.
