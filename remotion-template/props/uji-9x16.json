@@ -1,0 +1,12 @@
+{
+  "footage": { "src": "footage/contoh-footage.mp4", "startSeconds": 0, "volume": 0 },
+  "audio": { "src": "audio/contoh-narasi.wav", "volume": 1 },
+  "title": "Pelunasan Haji Tahap I Capai 71,97%",
+  "kicker": "KABAR PAGI",
+  "titleAlign": "center",
+  "titleSeconds": 6,
+  "captionsSrc": "captions/contoh-narasi.json",
+  "watermark": { "text": "@kabarmakkah", "position": "bottom-left", "opacity": 0.8 },
+  "durationSeconds": 24,
+  "theme": { "font": "Poppins", "accent": "#F5C542", "scrim": 0.5 }
+}

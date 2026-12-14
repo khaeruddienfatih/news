@@ -1,0 +1,24 @@
+{
+  "name": "template-video-haji-umroh",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Template Remotion 9:16 untuk video haji dan umroh (judul, footage, narasi, subtitle, watermark dapat diganti lewat berkas props).",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc -p .",
+    "render": "node scripts/render.mjs"
+  },
+  "dependencies": {
+    "@remotion/captions": "^4.0.549",
+    "@remotion/cli": "^4.0.549",
+    "@remotion/google-fonts": "^4.0.549",
+    "@remotion/media": "^4.0.549",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "typescript": "^7.0.2"
+  }
+}

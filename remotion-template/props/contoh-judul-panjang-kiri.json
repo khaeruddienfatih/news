@@ -1,0 +1,27 @@
+{
+  "footage": {
+    "src": "footage/contoh-footage.mp4",
+    "startSeconds": 0,
+    "volume": 0
+  },
+  "audio": {
+    "src": "audio/contoh-narasi.wav",
+    "volume": 1
+  },
+  "title": "Kemenhaj Periksa KBIHU di Surabaya, Dugaan Pungutan Tambahan Rp15 Juta per Jemaah",
+  "kicker": "WASPADA",
+  "titleAlign": "left",
+  "titleSeconds": 6,
+  "captionsSrc": "captions/contoh-narasi.json",
+  "watermark": {
+    "text": "@akun_dengan_nama_yang_cukup_panjang_sekali",
+    "position": "top-right",
+    "opacity": 0.8
+  },
+  "durationSeconds": 24,
+  "theme": {
+    "font": "Montserrat",
+    "accent": "#F5C542",
+    "scrim": 0.5
+  }
+}
